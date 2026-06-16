@@ -1,5 +1,3 @@
-# 🎬 Ứng dụng Quản lý Phim (JDBC & PostgreSQL)
-
 ## 📌 Hướng dẫn check bài
 1. **Thiết lập Database:** - Mở PostgreSQL, tạo một Database mới có tên là `m02s17b03`.
     - Chạy toàn bộ script trong file `db.sql` đính kèm vào Database vừa tạo.
